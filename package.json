@@ -1,8 +1,20 @@
 {
   "name": "muza-portfolio",
-  "private": true,
   "version": "0.0.0",
+  "private": true,
+  "description": "This project was bootstrapped with Vite and uses React as the framework.",
+  "homepage": "https://github.com/muzamiliqbalganaie/My-Portfolio#readme",
+  "bugs": {
+    "url": "https://github.com/muzamiliqbalganaie/My-Portfolio/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muzamiliqbalganaie/My-Portfolio.git"
+  },
+  "license": "ISC",
+  "author": "muzamil iqbal ganaie",
   "type": "module",
+  "main": "eslint.config.js",
   "scripts": {
     "start": "vite",
     "dev": "vite",

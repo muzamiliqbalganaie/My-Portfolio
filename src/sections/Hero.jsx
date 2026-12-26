@@ -5,7 +5,7 @@ import HackerRoom from '../components/HackerRoom'
 import CanvasLoader from '../components/CanvasLoader';
 import { useMediaQuery } from 'react-responsive';
 import { calculateSizes } from '../constants';
-import Target from '../components/Target';
+// import Target from '../components/Target';
 import ReactLogo from '../components/ReactLogo';
 import Cube from '../components/Cube';
 import Rings from '../components/Ring';
@@ -43,7 +43,7 @@ const Hero = () => {
             <div className='h-100vh absolute inset-3'>
                 {/*<Leva/>*/}
                 <Canvas className='w-full h-full '>
-                    <Suspense fallback={<CanvasLoader />}>
+                    <Suspense fallback={null}>
                         <PerspectiveCamera
                             makeDefault
                             position={[0, 0, 20]}
@@ -56,7 +56,7 @@ const Hero = () => {
                             />
                         </HeroCamera>
                         <group>
-                            <Target position={sizes.targetPosition} />
+                            {/*<Target position={sizes.targetPosition} />*/}
                             <CvMesh position={sizes.cvPosition} onHoverCV={handleHoverCV} /> {/* Pass hover handler */}
                             <ReactLogo position={sizes.reactLogoPosition} />
                             <Cube position={sizes.cubePosition} />

@@ -1,8 +1,9 @@
 import KnowledgeMap from './KnowledgeMap';
 
 const ErDiagaram = () => {
+
     return (
-        <div className=''>
+        <div>
             <KnowledgeMap />
         </div>
     )
