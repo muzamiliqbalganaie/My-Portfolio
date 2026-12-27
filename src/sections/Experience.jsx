@@ -23,7 +23,7 @@ const WorkExperience = () => {
                             <directionalLight position={[10, 10, 10]} intensity={1} />
                             <OrbitControls enableZoom={false} maxPolarAngle={Math.PI / 2} />
 
-                            <Suspense fallback={<CanvasLoader />}>
+                            <Suspense fallback={null}>
                                 <Developer position-y={-3} scale={3} animationName={animationName} />
                             </Suspense>
                         </Canvas>
